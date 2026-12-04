@@ -31,3 +31,7 @@ The app uses built-in macOS frameworks to analyze audio on your Mac in memory.
 ## Test
 
 Run `make test` to feed synthesized audio directly to the detector.
+
+## License
+
+CoreTempo is licensed under the [MIT License](LICENSE).
